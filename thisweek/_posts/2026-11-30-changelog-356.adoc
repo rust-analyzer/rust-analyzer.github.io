@@ -1,0 +1,26 @@
+= Changelog #356
+:sectanchors:
+:experimental:
+:page-layout: post
+
+Commit: commit:ba291236b586462d48adc87b4744e1499f68212b[] +
+Release: release:2026-11-30[] (`v0.3.3138`)
+
+== Performance Improvements
+
+* pr:23709[] (first contribution) cache the mark when expanding MBE.
+* pr:23736[] create fresh trait arguments lazily in method probing.
+* pr:23735[] swap obligation buffers instead of draining.
+
+== Fixes
+
+* pr:23680[] handle integer width and signedness correctly in consteval intrinsics.
+* pr:23332[] normalize line endings in `Vfs::set_file_contents`.
+* pr:23716[] handle non-UTF-8 files consistently.
+
+== Internal Improvements
+
+* pr:23664[] re-sync dyn compatibility with rustc.
+* pr:23152[] store token trees in the `tt` representation in the proc macro server.
+* pr:23707[] reduce code duplication in `substs_from_args_and_bindings`.
+* pr:23726[] improve missing proc-macro expander errors.
