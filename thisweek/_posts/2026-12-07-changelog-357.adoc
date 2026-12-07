@@ -1,0 +1,26 @@
+= Changelog #357
+:sectanchors:
+:experimental:
+:page-layout: post
+
+Commit: commit:ab4c80c6aaef780c7f046b53bf5ecb54be4715ea[] +
+Release: release:2026-12-07[] (`v0.3.3146`)
+
+== Performance Improvements
+
+* pr:23738[] index crate and dependency impls by trait.
+* pr:23737[] pre-intern common solver variables.
+
+== Fixes
+
+* pr:23739[] (first contribution) don't force-capture locals of `ref` async closure params.
+* pr:23692[] fix an issue with auto-imports and exclusions.
+* pr:23728[] fix an event loop panic when unwatched files change.
+* pr:23774[], pr:23775[] don't offer `unwrap_type_to_generic_arg` on trait references.
+* pr:22586[] avoid panics in `destructure` / `convert` assists when a macro expands a usage twice.
+
+== Internal Improvements
+
+* pr:23627[] (first contribution) show outdated toolchain message as a non-modal notification.
+* pr:23760[] (first contribution) port `macros` crate to `syn` 3.
+* pr:23761[] remove `DbInterner::conjure` from `Callable::erased_sig`.
