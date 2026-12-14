@@ -31,4 +31,4 @@ Release: release:2026-10-19[] (`v0.3.3089`)
 
 * pr:23488[] (first contribution) pin GitHub actions by hash.
 * pr:23503[] (first contribution) pass `rustc` path to `unstable-book-gen`.
-* pr:23181[] break up `hir-ty` up, part 1.
+* pr:23181[] break up `hir-ty`, part 1.

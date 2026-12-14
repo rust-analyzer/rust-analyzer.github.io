@@ -1,0 +1,27 @@
+= Changelog #358
+:sectanchors:
+:experimental:
+:page-layout: post
+
+Commit: commit:ff273878e4617eb21b16406673b1fa4faa5b6632[] +
+Release: release:2026-12-14[] (`0.3.3154`)
+
+== New Features
+
+* pr:23781[] (first contribution) support `flycheckWorkspace` runnables in `rust-project.json`.
+
+== Fixes
+
+* pr:23798[] (first contribution) reject renames in braced and starred use statements.
+* pr:23790[] fix "Find all references" on private functions in ``include!``d files.
+* pr:23806[] fix a panic on `self_` as a parameter name.
+* pr:23819[] make sure SCIP `enclosing_range` is lexically enclosing.
+
+== Internal Improvements
+
+* pr:23796[] require pre-arranged reviewer for AI PRs.
+* pr:23668[] break up `hir-ty`, part 2.
+* pr:23699[] bump `rustc` crates a little.
+* pr:22127[] use `!` as the never type fallback.
+* pr:23782[] replace most uses of `Name::display_no_db`.
+* pr:23816[] fix `rustc_private` proc macro discovery from crates named with `-`.
