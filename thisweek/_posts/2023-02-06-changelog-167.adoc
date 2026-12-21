@@ -4,7 +4,7 @@
 :page-layout: post
 
 Commit: commit:0b32b65ca6aee21f352d178eeb0b85e092a93177[] +
-Release: release:2023-02-06[] (`0.3.1394`)
+Release: release:2023-02-06[] (`v0.3.1394`)
 
 == New Features
 

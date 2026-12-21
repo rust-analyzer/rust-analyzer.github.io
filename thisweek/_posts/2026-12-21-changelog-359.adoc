@@ -1,0 +1,29 @@
+= Changelog #359
+:sectanchors:
+:experimental:
+:page-layout: post
+
+Commit: commit:93f48034d8e96a3428438ad77da548025550bf84[] +
+Release: release:2026-12-21[] (`v0.3.3162`)
+
+== Performance Improvements
+
+* pr:23827[] avoid a clone and a peek in `syntax-bridge`.
+* pr:23866[] avoid double GC after cache priming.
+* pr:23826[] avoid an unnecessary clone in the event loop.
+
+== Fixes
+
+* pr:23870[] fix detail location in const rendering.
+* pr:23865[] use the right errors in `LowererCtx::parent_arg`.
+* pr:23859[] fix operator spans in SCIP.
+
+== Internal Improvements
+
+* pr:23834[] clean up fallback implementation.
+* pr:22463[] split `trait-impl-incorrect-safety`
+* pr:23820[] resync `next_solver::infer`.
+* pr:23700[], pr:23701[], pr:23702[] bump `rustc` crates a little more.
+* pr:23829[] drop `DbInterner::conjure`.
+* pr:23858[] log paths when `notify` fails.
+* pr:23851[] support cloning some iterators in `la_arena::ArenaMap`.
