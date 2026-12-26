@@ -1,0 +1,820 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>rust-analyzer</title>
+    <description>rust-analyzer: building a better Rust IDE</description>
+    <link>https://rust-analyzer.github.io//</link>
+    <atom:link href="https://rust-analyzer.github.io//feed.xml" rel="self" type="application/rss+xml"/>
+    <pubDate>Sat, 26 Dec 2026 00:18:07 +0000</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:18:07 +0000</lastBuildDate>
+    <generator>Jekyll v3.9.0</generator>
+    
+      <item>
+        <title>Changelog #359</title>
+        <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/12/21/changelog-359.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/12/21/changelog-359.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/93f48034d8e96a3428438ad77da548025550bf84&quot;&gt;&lt;code&gt;93f4803&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-12-21&quot;&gt;&lt;code&gt;2026-12-21&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3162&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;performance-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#performance-improvements&quot;&gt;&lt;/a&gt;Performance Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23827&quot;&gt;&lt;code&gt;#23827&lt;/code&gt;&lt;/a&gt; avoid a clone and a peek in &lt;code&gt;syntax-bridge&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23866&quot;&gt;&lt;code&gt;#23866&lt;/code&gt;&lt;/a&gt; avoid double GC after cache priming.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23826&quot;&gt;&lt;code&gt;#23826&lt;/code&gt;&lt;/a&gt; avoid an unnecessary clone in the event loop.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23870&quot;&gt;&lt;code&gt;#23870&lt;/code&gt;&lt;/a&gt; fix detail location in const rendering.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23865&quot;&gt;&lt;code&gt;#23865&lt;/code&gt;&lt;/a&gt; use the right errors in &lt;code&gt;LowererCtx::parent_arg&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23859&quot;&gt;&lt;code&gt;#23859&lt;/code&gt;&lt;/a&gt; fix operator spans in SCIP.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23834&quot;&gt;&lt;code&gt;#23834&lt;/code&gt;&lt;/a&gt; clean up fallback implementation.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/22463&quot;&gt;&lt;code&gt;#22463&lt;/code&gt;&lt;/a&gt; split &lt;code&gt;trait-impl-incorrect-safety&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23820&quot;&gt;&lt;code&gt;#23820&lt;/code&gt;&lt;/a&gt; resync &lt;code&gt;next_solver::infer&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23700&quot;&gt;&lt;code&gt;#23700&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23701&quot;&gt;&lt;code&gt;#23701&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23702&quot;&gt;&lt;code&gt;#23702&lt;/code&gt;&lt;/a&gt; bump &lt;code&gt;rustc&lt;/code&gt; crates a little more.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23829&quot;&gt;&lt;code&gt;#23829&lt;/code&gt;&lt;/a&gt; drop &lt;code&gt;DbInterner::conjure&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23858&quot;&gt;&lt;code&gt;#23858&lt;/code&gt;&lt;/a&gt; log paths when &lt;code&gt;notify&lt;/code&gt; fails.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23851&quot;&gt;&lt;code&gt;#23851&lt;/code&gt;&lt;/a&gt; support cloning some iterators in &lt;code&gt;la_arena::ArenaMap&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #358</title>
+        <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/12/14/changelog-358.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/12/14/changelog-358.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/ff273878e4617eb21b16406673b1fa4faa5b6632&quot;&gt;&lt;code&gt;ff27387&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-12-14&quot;&gt;&lt;code&gt;2026-12-14&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3154&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;new-features&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#new-features&quot;&gt;&lt;/a&gt;New Features&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23781&quot;&gt;&lt;code&gt;#23781&lt;/code&gt;&lt;/a&gt; (first contribution) support &lt;code&gt;flycheckWorkspace&lt;/code&gt; runnables in &lt;code&gt;rust-project.json&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23798&quot;&gt;&lt;code&gt;#23798&lt;/code&gt;&lt;/a&gt; (first contribution) reject renames in braced and starred use statements.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23790&quot;&gt;&lt;code&gt;#23790&lt;/code&gt;&lt;/a&gt; fix &quot;Find all references&quot; on private functions in &lt;code&gt;include!&lt;/code&gt;d files.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23806&quot;&gt;&lt;code&gt;#23806&lt;/code&gt;&lt;/a&gt; fix a panic on &lt;code&gt;self_&lt;/code&gt; as a parameter name.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23819&quot;&gt;&lt;code&gt;#23819&lt;/code&gt;&lt;/a&gt; make sure SCIP &lt;code&gt;enclosing_range&lt;/code&gt; is lexically enclosing.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23796&quot;&gt;&lt;code&gt;#23796&lt;/code&gt;&lt;/a&gt; require pre-arranged reviewer for AI PRs.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23668&quot;&gt;&lt;code&gt;#23668&lt;/code&gt;&lt;/a&gt; break up &lt;code&gt;hir-ty&lt;/code&gt;, part 2.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23699&quot;&gt;&lt;code&gt;#23699&lt;/code&gt;&lt;/a&gt; bump &lt;code&gt;rustc&lt;/code&gt; crates a little.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/22127&quot;&gt;&lt;code&gt;#22127&lt;/code&gt;&lt;/a&gt; use &lt;code&gt;!&lt;/code&gt; as the never type fallback.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23782&quot;&gt;&lt;code&gt;#23782&lt;/code&gt;&lt;/a&gt; replace most uses of &lt;code&gt;Name::display_no_db&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23816&quot;&gt;&lt;code&gt;#23816&lt;/code&gt;&lt;/a&gt; fix &lt;code&gt;rustc_private&lt;/code&gt; proc macro discovery from crates named with &lt;code&gt;-&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #357</title>
+        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/12/07/changelog-357.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/12/07/changelog-357.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/ab4c80c6aaef780c7f046b53bf5ecb54be4715ea&quot;&gt;&lt;code&gt;ab4c80c&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-12-07&quot;&gt;&lt;code&gt;2026-12-07&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3146&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;performance-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#performance-improvements&quot;&gt;&lt;/a&gt;Performance Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23738&quot;&gt;&lt;code&gt;#23738&lt;/code&gt;&lt;/a&gt; index crate and dependency impls by trait.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23737&quot;&gt;&lt;code&gt;#23737&lt;/code&gt;&lt;/a&gt; pre-intern common solver variables.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23739&quot;&gt;&lt;code&gt;#23739&lt;/code&gt;&lt;/a&gt; (first contribution) don&amp;#8217;t force-capture locals of &lt;code&gt;ref&lt;/code&gt; async closure params.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23692&quot;&gt;&lt;code&gt;#23692&lt;/code&gt;&lt;/a&gt; fix an issue with auto-imports and exclusions.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23728&quot;&gt;&lt;code&gt;#23728&lt;/code&gt;&lt;/a&gt; fix an event loop panic when unwatched files change.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23774&quot;&gt;&lt;code&gt;#23774&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23775&quot;&gt;&lt;code&gt;#23775&lt;/code&gt;&lt;/a&gt; don&amp;#8217;t offer &lt;code&gt;unwrap_type_to_generic_arg&lt;/code&gt; on trait references.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/22586&quot;&gt;&lt;code&gt;#22586&lt;/code&gt;&lt;/a&gt; avoid panics in &lt;code&gt;destructure&lt;/code&gt; / &lt;code&gt;convert&lt;/code&gt; assists when a macro expands a usage twice.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23627&quot;&gt;&lt;code&gt;#23627&lt;/code&gt;&lt;/a&gt; (first contribution) show outdated toolchain message as a non-modal notification.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23760&quot;&gt;&lt;code&gt;#23760&lt;/code&gt;&lt;/a&gt; (first contribution) port &lt;code&gt;macros&lt;/code&gt; crate to &lt;code&gt;syn&lt;/code&gt; 3.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23761&quot;&gt;&lt;code&gt;#23761&lt;/code&gt;&lt;/a&gt; remove &lt;code&gt;DbInterner::conjure&lt;/code&gt; from &lt;code&gt;Callable::erased_sig&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #356</title>
+        <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/11/30/changelog-356.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/11/30/changelog-356.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/ba291236b586462d48adc87b4744e1499f68212b&quot;&gt;&lt;code&gt;ba29123&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-11-30&quot;&gt;&lt;code&gt;2026-11-30&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3138&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;performance-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#performance-improvements&quot;&gt;&lt;/a&gt;Performance Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23709&quot;&gt;&lt;code&gt;#23709&lt;/code&gt;&lt;/a&gt; (first contribution) cache the mark when expanding MBE.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23736&quot;&gt;&lt;code&gt;#23736&lt;/code&gt;&lt;/a&gt; create fresh trait arguments lazily in method probing.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23735&quot;&gt;&lt;code&gt;#23735&lt;/code&gt;&lt;/a&gt; swap obligation buffers instead of draining.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23680&quot;&gt;&lt;code&gt;#23680&lt;/code&gt;&lt;/a&gt; handle integer width and signedness correctly in consteval intrinsics.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23332&quot;&gt;&lt;code&gt;#23332&lt;/code&gt;&lt;/a&gt; normalize line endings in &lt;code&gt;Vfs::set_file_contents&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23716&quot;&gt;&lt;code&gt;#23716&lt;/code&gt;&lt;/a&gt; handle non-UTF-8 files consistently.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23664&quot;&gt;&lt;code&gt;#23664&lt;/code&gt;&lt;/a&gt; re-sync dyn compatibility with rustc.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23152&quot;&gt;&lt;code&gt;#23152&lt;/code&gt;&lt;/a&gt; store token trees in the &lt;code&gt;tt&lt;/code&gt; representation in the proc macro server.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23707&quot;&gt;&lt;code&gt;#23707&lt;/code&gt;&lt;/a&gt; reduce code duplication in &lt;code&gt;substs_from_args_and_bindings&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23726&quot;&gt;&lt;code&gt;#23726&lt;/code&gt;&lt;/a&gt; improve missing proc-macro expander errors.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #355</title>
+        <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/11/23/changelog-355.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/11/23/changelog-355.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/37721d141370e0904033f7fc3a3abe11c446c4c1&quot;&gt;&lt;code&gt;37721d1&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-11-23&quot;&gt;&lt;code&gt;2026-11-23&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3130&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;new-features&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#new-features&quot;&gt;&lt;/a&gt;New Features&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23549&quot;&gt;&lt;code&gt;#23549&lt;/code&gt;&lt;/a&gt; handle custom iterator adapters in chaining inlay hints.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;performance-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#performance-improvements&quot;&gt;&lt;/a&gt;Performance Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23678&quot;&gt;&lt;code&gt;#23678&lt;/code&gt;&lt;/a&gt; fix accidentally quadratic type inference.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23688&quot;&gt;&lt;code&gt;#23688&lt;/code&gt;&lt;/a&gt; (first contribution) make sure copied lockfiles are writable.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23685&quot;&gt;&lt;code&gt;#23685&lt;/code&gt;&lt;/a&gt; allow &lt;code&gt;#[notable_trait]&lt;/code&gt; arguments.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23689&quot;&gt;&lt;code&gt;#23689&lt;/code&gt;&lt;/a&gt; exclude proc macro crates from lang item computations.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23694&quot;&gt;&lt;code&gt;#23694&lt;/code&gt;&lt;/a&gt; respect &lt;code&gt;is_workspace_member&lt;/code&gt; for all crates in &lt;code&gt;rust-project.json&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/22211&quot;&gt;&lt;code&gt;#22211&lt;/code&gt;&lt;/a&gt; handle const placeholders in &lt;code&gt;extract_type_alias&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23697&quot;&gt;&lt;code&gt;#23697&lt;/code&gt;&lt;/a&gt; remove &lt;code&gt;DbInterner::conjure&lt;/code&gt; from &lt;code&gt;hir::Type&lt;/code&gt; methods.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23459&quot;&gt;&lt;code&gt;#23459&lt;/code&gt;&lt;/a&gt; add tests for &lt;code&gt;stdx::thread::Pool&lt;/code&gt; and fix ordering issue.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23691&quot;&gt;&lt;code&gt;#23691&lt;/code&gt;&lt;/a&gt; work around &lt;code&gt;PartialEq&lt;/code&gt; lang item change.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23594&quot;&gt;&lt;code&gt;#23594&lt;/code&gt;&lt;/a&gt; resolve &lt;code&gt;artipacked&lt;/code&gt; and &lt;code&gt;template-injection&lt;/code&gt; in workflows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23470&quot;&gt;&lt;code&gt;#23470&lt;/code&gt;&lt;/a&gt; use trusted publishing for the VS Code extensions.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #354</title>
+        <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/11/16/changelog-354.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/11/16/changelog-354.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/946b80a756ac1a1ef8882ec65e4f3199e38a23c7&quot;&gt;&lt;code&gt;946b80a&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-11-16&quot;&gt;&lt;code&gt;2026-11-16&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3121&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23585&quot;&gt;&lt;code&gt;#23585&lt;/code&gt;&lt;/a&gt; (first contribution) parse final associated functions.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23638&quot;&gt;&lt;code&gt;#23638&lt;/code&gt;&lt;/a&gt; don&amp;#8217;t evaluate large &lt;code&gt;u128&lt;/code&gt; values to negative floats.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23543&quot;&gt;&lt;code&gt;#23543&lt;/code&gt;&lt;/a&gt; fix a panic with &lt;code&gt;for&amp;lt;'a&amp;gt;&lt;/code&gt; on types using &lt;code&gt;#[derive()]&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23654&quot;&gt;&lt;code&gt;#23654&lt;/code&gt;&lt;/a&gt; add &lt;code&gt;&amp;amp;&lt;/code&gt; for postfix &lt;code&gt;.for&lt;/code&gt; completions if only references implement &lt;code&gt;IntoIterator&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23637&quot;&gt;&lt;code&gt;#23637&lt;/code&gt;&lt;/a&gt; add macOS, iOS, Android and musl &lt;code&gt;#[cfg(target)]&lt;/code&gt; completions.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23636&quot;&gt;&lt;code&gt;#23636&lt;/code&gt;&lt;/a&gt; don&amp;#8217;t complete &lt;code&gt;#[repr(transparent)]&lt;/code&gt; after &lt;code&gt;align(&amp;#8230;&amp;#8203;)&lt;/code&gt; or &lt;code&gt;packed&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23649&quot;&gt;&lt;code&gt;#23649&lt;/code&gt;&lt;/a&gt; don&amp;#8217;t complete types in type anchors.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23647&quot;&gt;&lt;code&gt;#23647&lt;/code&gt;&lt;/a&gt; complete &lt;code&gt;fn&lt;/code&gt; and &lt;code&gt;unsafe&lt;/code&gt; after &lt;code&gt;const&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23635&quot;&gt;&lt;code&gt;#23635&lt;/code&gt;&lt;/a&gt; (first contribution) add &lt;code&gt;--num-threads&lt;/code&gt; to &lt;code&gt;lsif&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23665&quot;&gt;&lt;code&gt;#23665&lt;/code&gt;&lt;/a&gt; replace &lt;code&gt;builtin #&lt;/code&gt; with forced keywords.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23640&quot;&gt;&lt;code&gt;#23640&lt;/code&gt;&lt;/a&gt; disallow ZSTs in &lt;code&gt;ThinMap&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23657&quot;&gt;&lt;code&gt;#23657&lt;/code&gt;&lt;/a&gt; update &lt;code&gt;hir-ty/next_solver/consts&lt;/code&gt; to match 0.166.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23599&quot;&gt;&lt;code&gt;#23599&lt;/code&gt;&lt;/a&gt; run the bundler on the extension crate graph view.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23639&quot;&gt;&lt;code&gt;#23639&lt;/code&gt;&lt;/a&gt; bump Node.js target and VS Code dependencies.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #353</title>
+        <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/11/09/changelog-353.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/11/09/changelog-353.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/e5e7830640558e323e89c831488a3172b58dc66d&quot;&gt;&lt;code&gt;e5e7830&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-11-09&quot;&gt;&lt;code&gt;2026-11-09&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3113&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;new-features&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#new-features&quot;&gt;&lt;/a&gt;New Features&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23600&quot;&gt;&lt;code&gt;#23600&lt;/code&gt;&lt;/a&gt; (first contribution) add option to only show implicit drop hints for types with drop glue.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23558&quot;&gt;&lt;code&gt;#23558&lt;/code&gt;&lt;/a&gt; (first contribution) remove the &quot;Create Rust Project&quot; button from the welcome view.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23583&quot;&gt;&lt;code&gt;#23583&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23589&quot;&gt;&lt;code&gt;#23589&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23619&quot;&gt;&lt;code&gt;#23619&lt;/code&gt;&lt;/a&gt; add &lt;code&gt;invalid-pat-path-res&lt;/code&gt;, &lt;code&gt;match-inherited-imm-ref-with-mut-ref-pat&lt;/code&gt; and &lt;code&gt;unresolved-associated-type&lt;/code&gt; diagnostics.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/21392&quot;&gt;&lt;code&gt;#21392&lt;/code&gt;&lt;/a&gt; enable &lt;code&gt;jemalloc&lt;/code&gt; for Linux glibc releases.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;performance-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#performance-improvements&quot;&gt;&lt;/a&gt;Performance Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23591&quot;&gt;&lt;code&gt;#23591&lt;/code&gt;&lt;/a&gt; micro-optimize lang items.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23598&quot;&gt;&lt;code&gt;#23598&lt;/code&gt;&lt;/a&gt; (first contribution) match &lt;code&gt;rustc-unicode&lt;/code&gt; locations in the problem matcher.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23478&quot;&gt;&lt;code&gt;#23478&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23631&quot;&gt;&lt;code&gt;#23631&lt;/code&gt;&lt;/a&gt; complete trait &lt;code&gt;dyn&lt;/code&gt; in type location.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23606&quot;&gt;&lt;code&gt;#23606&lt;/code&gt;&lt;/a&gt; improve emission of associated item bounds on built-in derives.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23610&quot;&gt;&lt;code&gt;#23610&lt;/code&gt;&lt;/a&gt; match &lt;code&gt;rustc&lt;/code&gt; coercion logic.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23608&quot;&gt;&lt;code&gt;#23608&lt;/code&gt;&lt;/a&gt; fix a panic in MIR evaluation.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23579&quot;&gt;&lt;code&gt;#23579&lt;/code&gt;&lt;/a&gt; don&amp;#8217;t suggest unreachable paths for struct literals.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23615&quot;&gt;&lt;code&gt;#23615&lt;/code&gt;&lt;/a&gt; fix &lt;code&gt;#[repr(i28)]&lt;/code&gt; completion.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23620&quot;&gt;&lt;code&gt;#23620&lt;/code&gt;&lt;/a&gt; offer &lt;code&gt;destructure_struct_binding&lt;/code&gt; on wildcard patterns.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23592&quot;&gt;&lt;code&gt;#23592&lt;/code&gt;&lt;/a&gt; offer &lt;code&gt;generate_doc_example&lt;/code&gt; on re-exported item.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23554&quot;&gt;&lt;code&gt;#23554&lt;/code&gt;&lt;/a&gt; fix GAT bounds position after &lt;code&gt;move_bounds_to_where_clause&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23616&quot;&gt;&lt;code&gt;#23616&lt;/code&gt;&lt;/a&gt; fix a panic on casts in &lt;code&gt;apply_demorgan&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23602&quot;&gt;&lt;code&gt;#23602&lt;/code&gt;&lt;/a&gt; fix a panic in &lt;code&gt;generate_function&lt;/code&gt; when generics are present.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23623&quot;&gt;&lt;code&gt;#23623&lt;/code&gt;&lt;/a&gt; store &lt;code&gt;{Type,Const}ParamId&lt;/code&gt; in &lt;code&gt;keys::{TYPE,CONST}_PARAM&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23514&quot;&gt;&lt;code&gt;#23514&lt;/code&gt;&lt;/a&gt; merge &lt;code&gt;expect-test&lt;/code&gt; into the rust-analyzer repo.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #352</title>
+        <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/11/02/changelog-352.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/11/02/changelog-352.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/b98172d80f0da12bbde3d6733c274e17cb6417aa&quot;&gt;&lt;code&gt;b98172d&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-11-02&quot;&gt;&lt;code&gt;2026-11-02&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3105&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;new-features&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#new-features&quot;&gt;&lt;/a&gt;New Features&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23573&quot;&gt;&lt;code&gt;#23573&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23572&quot;&gt;&lt;code&gt;#23572&lt;/code&gt;&lt;/a&gt; bump &lt;code&gt;rustc_lexer&lt;/code&gt; and handle forced keywords (&lt;code&gt;k#&lt;/code&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;performance-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#performance-improvements&quot;&gt;&lt;/a&gt;Performance Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23228&quot;&gt;&lt;code&gt;#23228&lt;/code&gt;&lt;/a&gt; add &lt;code&gt;ThinMap&lt;/code&gt;, a map that uses &lt;code&gt;ThinVec&lt;/code&gt; when the length is small (saves 38 MB on &lt;code&gt;self&lt;/code&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23534&quot;&gt;&lt;code&gt;#23534&lt;/code&gt;&lt;/a&gt; (first contribution) fix push diagnostics.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23495&quot;&gt;&lt;code&gt;#23495&lt;/code&gt;&lt;/a&gt; fix a panic on by projection types.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23562&quot;&gt;&lt;code&gt;#23562&lt;/code&gt;&lt;/a&gt; don&amp;#8217;t complete &lt;code&gt;f(*&amp;amp;val)&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23586&quot;&gt;&lt;code&gt;#23586&lt;/code&gt;&lt;/a&gt; fix lowering of &lt;code&gt;yield&lt;/code&gt; in &lt;code&gt;async gen&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23588&quot;&gt;&lt;code&gt;#23588&lt;/code&gt;&lt;/a&gt; use macOS 15 runners and bump deployment target.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23577&quot;&gt;&lt;code&gt;#23577&lt;/code&gt;&lt;/a&gt; remove &lt;code&gt;InferenceResult.error_ty&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23576&quot;&gt;&lt;code&gt;#23576&lt;/code&gt;&lt;/a&gt; bump &lt;code&gt;rowan&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #351</title>
+        <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/10/26/changelog-351.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/10/26/changelog-351.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/0c4d74686b21f2b3bd8872b6d3cf36ad2e740d49&quot;&gt;&lt;code&gt;0c4d746&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-10-26&quot;&gt;&lt;code&gt;2026-10-26&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3097&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23533&quot;&gt;&lt;code&gt;#23533&lt;/code&gt;&lt;/a&gt; (first contribution) emit &lt;code&gt;invalid-range-pat-type&lt;/code&gt; range patterns with invalid inferred types.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23231&quot;&gt;&lt;code&gt;#23231&lt;/code&gt;&lt;/a&gt; fix a panic in &lt;code&gt;inline_call&lt;/code&gt; with usages in macro calls.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23518&quot;&gt;&lt;code&gt;#23518&lt;/code&gt;&lt;/a&gt; escape keyword module name completions.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23529&quot;&gt;&lt;code&gt;#23529&lt;/code&gt;&lt;/a&gt; offer &lt;code&gt;main&lt;/code&gt; and &lt;code&gt;lib&lt;/code&gt; modules in completion.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23489&quot;&gt;&lt;code&gt;#23489&lt;/code&gt;&lt;/a&gt; compute ref-match on undotted &lt;code&gt;self&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23424&quot;&gt;&lt;code&gt;#23424&lt;/code&gt;&lt;/a&gt; fix some &lt;code&gt;NamedTempFile&lt;/code&gt; issues on Windows.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23296&quot;&gt;&lt;code&gt;#23296&lt;/code&gt;&lt;/a&gt; search manifest ancestors for the lockfile when fetching Cargo metadata.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23552&quot;&gt;&lt;code&gt;#23552&lt;/code&gt;&lt;/a&gt; fix status message reporting for clients not supporting &lt;code&gt;experimental/serverStatusNotification&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23484&quot;&gt;&lt;code&gt;#23484&lt;/code&gt;&lt;/a&gt; set up automated sync of target feature implications.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23536&quot;&gt;&lt;code&gt;#23536&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23535&quot;&gt;&lt;code&gt;#23535&lt;/code&gt;&lt;/a&gt;, &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23532&quot;&gt;&lt;code&gt;#23532&lt;/code&gt;&lt;/a&gt; publish a new version of &lt;code&gt;smol_str&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+      <item>
+        <title>Changelog #350</title>
+        <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+        <link>https://rust-analyzer.github.io//thisweek/2026/10/19/changelog-350.html</link>
+        <guid isPermaLink="true">https://rust-analyzer.github.io//thisweek/2026/10/19/changelog-350.html</guid>
+        <description>&lt;div id=&quot;preamble&quot;&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;paragraph&quot;&gt;
+&lt;p&gt;Commit: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/commit/5ec20d044dbf04895877a55921ddc0ae6e73e127&quot;&gt;&lt;code&gt;5ec20d0&lt;/code&gt;&lt;/a&gt;&lt;br&gt;
+Release: &lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/releases/2026-10-19&quot;&gt;&lt;code&gt;2026-10-19&lt;/code&gt;&lt;/a&gt; (&lt;code&gt;v0.3.3089&lt;/code&gt;)&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;new-features&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#new-features&quot;&gt;&lt;/a&gt;New Features&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23428&quot;&gt;&lt;code&gt;#23428&lt;/code&gt;&lt;/a&gt; support inlining functions into macro calls.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;performance-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#performance-improvements&quot;&gt;&lt;/a&gt;Performance Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23207&quot;&gt;&lt;code&gt;#23207&lt;/code&gt;&lt;/a&gt; querify some functions called by the trait solver.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;fixes&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#fixes&quot;&gt;&lt;/a&gt;Fixes&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23513&quot;&gt;&lt;code&gt;#23513&lt;/code&gt;&lt;/a&gt; (first contribution) fix a &lt;code&gt;viewMir&lt;/code&gt; panic in code containing field projections.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23500&quot;&gt;&lt;code&gt;#23500&lt;/code&gt;&lt;/a&gt; allow &lt;code&gt;_ = return else {};&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23508&quot;&gt;&lt;code&gt;#23508&lt;/code&gt;&lt;/a&gt; update enum niche decoding to match &lt;code&gt;rustc&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23179&quot;&gt;&lt;code&gt;#23179&lt;/code&gt;&lt;/a&gt; fix handling of generic params in anonymous consts.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23504&quot;&gt;&lt;code&gt;#23504&lt;/code&gt;&lt;/a&gt; fix a stack overflow when computing the layout of recursive structs.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23523&quot;&gt;&lt;code&gt;#23523&lt;/code&gt;&lt;/a&gt; improve attribute completion when missing snippet support.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23507&quot;&gt;&lt;code&gt;#23507&lt;/code&gt;&lt;/a&gt; quote attribute values &lt;code&gt;cfg!()&lt;/code&gt; completions.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/22185&quot;&gt;&lt;code&gt;#22185&lt;/code&gt;&lt;/a&gt; handle tail expressions in the &lt;code&gt;type-mismatch&lt;/code&gt; quick fix.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23493&quot;&gt;&lt;code&gt;#23493&lt;/code&gt;&lt;/a&gt; don&amp;#8217;t offer &lt;code&gt;add_turbo_fish&lt;/code&gt; for lifetimes.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23173&quot;&gt;&lt;code&gt;#23173&lt;/code&gt;&lt;/a&gt; disambiguate SCIP monikers in crates with multiple targets.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;sect1&quot;&gt;
+&lt;h2 id=&quot;internal-improvements&quot;&gt;&lt;a class=&quot;anchor&quot; href=&quot;#internal-improvements&quot;&gt;&lt;/a&gt;Internal Improvements&lt;/h2&gt;
+&lt;div class=&quot;sectionbody&quot;&gt;
+&lt;div class=&quot;ulist&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23488&quot;&gt;&lt;code&gt;#23488&lt;/code&gt;&lt;/a&gt; (first contribution) pin GitHub actions by hash.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23503&quot;&gt;&lt;code&gt;#23503&lt;/code&gt;&lt;/a&gt; (first contribution) pass &lt;code&gt;rustc&lt;/code&gt; path to &lt;code&gt;unstable-book-gen&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/rust-analyzer/rust-analyzer/pull/23181&quot;&gt;&lt;code&gt;#23181&lt;/code&gt;&lt;/a&gt; break up &lt;code&gt;hir-ty&lt;/code&gt;, part 1.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      </item>
+    
+  </channel>
+</rss>
