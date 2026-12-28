@@ -1,0 +1,18 @@
+= Changelog #360
+:sectanchors:
+:experimental:
+:page-layout: post
+
+Commit: commit:28ea28964d5e8630bceedf6edb1bc86b325add4a[] +
+Release: release:2026-12-28[] (`v0.3.3170`)
+
+== Fixes
+
+* pr:23897[] (first contribution) fix "Expand macro" and "Go to definition" on a derive with `#[cfg_attr]`.
+* pr:23899[] expand `$(...)?` in macros for every matched value.
+* pr:23876[] fix hovering literals in macro calls.
+* pr:23879[] don't panic on drop glue normalization failure.
+
+== Internal Improvements
+
+* pr:23903[] (first contribution) fix a panic in `analysis-stats --parallel`.
